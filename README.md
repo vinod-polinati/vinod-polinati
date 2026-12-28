@@ -1,6 +1,6 @@
 # Hi, I'm Vinod Polinati
 
-### Shipping prod @ [Statslane](https://www.statslane.com/)
+### shipping prod @ [Statslane](https://www.statslane.com/)
 
 [vinodpolinati.dev](https://www.vinodpolinati.dev)  
 [LinkedIn](https://www.linkedin.com/in/polinati-vinod)
